@@ -1,0 +1,6 @@
+# Official verified SHA256 checksums for Xiaomi AX3600 -> OpenWrt 25.12.6
+# Note: xmir-patcher main.zip is a moving GitHub branch archive, so verify its zip integrity after download.
+dfbe347339903f2ae348be2e4b6434cc77dfd2247d970d7be7b3eac76731dd40  01_stock_1.0.17/miwifi_r3600_firmware_5da25_1.0.17.bin
+994f415609a058ee44ab4fa92712c0cdb4e754aabb0abb0a70a0d0d9652ec357  02_openwrt_25.12.6/openwrt-25.12.6-qualcommax-ipq807x-xiaomi_ax3600-initramfs-factory.ubi
+b4d26d71e913a12e9f35a362cc360d8de9e513563b8bbe1e7c8dc43796726729  02_openwrt_25.12.6/openwrt-25.12.6-qualcommax-ipq807x-xiaomi_ax3600-squashfs-sysupgrade.bin
+436e57a5e2daf1c5b4ece8851a7b7517c1fbc9e69acba8fac3806aa160f251b5  04_recovery_tool_windows/MIWIFIRepairTool.x86.zip
